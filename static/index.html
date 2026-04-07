@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path Optimization Agent</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Path Optimization Agent</h1>
+        <p>Enter your start location, end location, and any optional stops to find the optimal route.</p>
+
+        <form id="routeForm">
+            <div class="form-group">
+                <label for="start">Start Location:</label>
+                <input type="text" id="start" required placeholder="e.g., New York">
+            </div>
+
+            <div class="form-group">
+                <label for="end">End Location:</label>
+                <input type="text" id="end" required placeholder="e.g., Los Angeles">
+            </div>
+
+            <div class="form-group">
+                <label for="stops">Optional Stops (comma-separated):</label>
+                <input type="text" id="stops" placeholder="e.g., Chicago, Denver">
+            </div>
+
+            <button type="submit" id="submitBtn">Optimize Route</button>
+        </form>
+
+        <div id="loading" style="display: none;">
+            <p>Optimizing route... Please wait.</p>
+        </div>
+
+        <div id="result" style="display: none;">
+            <h2>Optimization Result</h2>
+            <pre id="resultContent"></pre>
+        </div>
+
+        <div id="error" style="display: none;">
+            <h2>Error</h2>
+            <p id="errorContent"></p>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
